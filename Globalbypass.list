@@ -2,4 +2,6 @@ DOMAIN-KEYWORD,push.apple.com
 DOMAIN-KEYWORD,cn-ssl
 DOMAIN-KEYWORD,updates.cdn-apple.com
 DOMAIN-KEYWORD,gsas.apple.com
+DOMAIN-KEYWORD,weatherkit
+DOMAIN-KEYWORD,weather-map
 DOMAIN-SUFFIX,cn
