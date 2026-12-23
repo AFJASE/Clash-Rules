@@ -4,6 +4,14 @@ DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,chatgpt
 DOMAIN-KEYWORD,gemini
+DOMAIN-KEYWORD,ai.google
+DOMAIN-KEYWORD,makersuite.google
+DOMAIN-KEYWORD,generativeai.google
+DOMAIN-KEYWORD,proactivebackend-pa.googleapis.com
+DOMAIN-KEYWORD,apis.google
+DOMAIN-KEYWORD,colab
+DOMAIN-KEYWORD,developerprofiles
+DOMAIN-KEYWORD,generativelanguage
 DOMAIN-KEYWORD,cursor
 DOMAIN-KEYWORD,meta.ai
 DOMAIN-KEYWORD,muse.ai
